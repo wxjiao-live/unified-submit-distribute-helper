@@ -1,0 +1,7 @@
+output/
+.git/
+__pycache__/
+.workbuddy/
+node_modules/
+.DS_Store
+*.tmp
